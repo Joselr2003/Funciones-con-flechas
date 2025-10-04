@@ -1,0 +1,63 @@
+/* Estilos generales del cuerpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Ocupa toda la pantalla */
+  margin: 0;
+}
+
+/* Caja central */
+.container {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+}
+
+/* Título */
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Cada etiqueta (Nota 1, Nota 2, etc.) */
+label {
+  display: block;
+  margin: 10px 0;
+  text-align: left;
+}
+
+/* Caja de texto (inputs) */
+input {
+  width: 100%;
+  padding: 5px;
+  margin-top: 5px;
+}
+
+/* Botón de calcular */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Efecto hover cuando pasas el mouse */
+button:hover {
+  background-color: #45a049;
+}
+
+/* Resultado final */
+#resultado {
+  margin-top: 20px;
+  color: #333;
+}
